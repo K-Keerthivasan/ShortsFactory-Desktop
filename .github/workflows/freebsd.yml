@@ -33,3 +33,5 @@ jobs:
       craft-fonts-ref: abb83316d96aa59c1cf64784289e378fe9fa5695
       skip-tests: true
       run-package-check: true
+      # cpal (apps/filmcraft) links ALSA's libasound.so.2 on FreeBSD; it is not in base.
+      runtime-packages: alsa-lib
